@@ -1,0 +1,67 @@
+const base = (id, w = 600, h = 400) =>
+  `https://images.unsplash.com/${id}?auto=format&fit=crop&w=${w}&h=${h}&q=80`;
+
+export const categoryImages = {
+  rings: base('photo-1605100804763-247f67b3557e'),
+  necklaces: base('photo-1599643478518-a784e5dc4c8f'),
+  earrings: base('photo-1535632066927-ab7c9ab60908'),
+  bracelets: base('photo-1611591437281-460bfbe9740c'),
+  bangles: base('photo-1617038260897-41a0084a9a1a'),
+  anklets: base('photo-1515562141207-7a88fb7ce338'),
+  pendants: base('photo-1573408301185-9146fe634ad0'),
+  brooches: base('photo-1601121143461-93d49cdda891'),
+  cufflinks: base('photo-1622434438188-iv7bd5477754'),
+  'hair accessories': base('photo-1522337360788-8b13dee7a37e'),
+  'body jewellery': base('photo-1602751584552-8ba173803f93'),
+  sets: base('photo-1511285560929-80b456fea0bc'),
+};
+
+const itemImages = {
+  'Solitaire Diamond Ring': base('photo-160356159611-043a5f281823'),
+  'Vintage Rose Gold Band': base('photo-1506630448388-4e683c67e19e'),
+  'Sapphire Halo Ring': base('photo-1515377905703-c4788e51af15'),
+  'Stackable Gold Rings Set': base('photo-1610377922950-17a2a2a0822a'),
+  'Emerald Cut Engagement Ring': base('photo-1460353581641-37baddab0fa2'),
+  'Pearl Strand Necklace': base('photo-1617038260897-41a0084a9a1a'),
+  'Gold Chain Layer Set': base('photo-1599643478518-a784e5dc4c8f'),
+  'Diamond Tennis Necklace': base('photo-1515377905703-c4788e51af15'),
+  'Lariat Y-Necklace': base('photo-1573408301185-9146fe634ad0'),
+  'Diamond Stud Earrings': base('photo-1535632066927-ab7c9ab60908'),
+  'Hoop Earrings': base('photo-1610377922950-17a2a2a0822a'),
+  'Chandelier Drop Earrings': base('photo-1601121143461-93d49cdda891'),
+  'Pearl Drop Earrings': base('photo-1515562141207-7a88fb7ce338'),
+  'Huggie Earrings': base('photo-1506630448388-4e683c67e19e'),
+  'Tennis Bracelet': base('photo-1611591437281-460bfbe9740c'),
+  'Curb Chain Bracelet': base('photo-1610377922950-17a2a2a0822a'),
+  'Charm Bracelet': base('photo-1601121143461-93d49cdda891'),
+  'Beaded Gemstone Bracelet': base('photo-1515562141207-7a88fb7ce338'),
+  'Gold Bangle Set': base('photo-1617038260897-41a0084a9a1a'),
+  'Diamond Bangle': base('photo-1515377905703-c4788e51af15'),
+  'Enamel Bangle': base('photo-1605100804763-247f67b3557e'),
+  'Delicate Chain Anklet': base('photo-1599643478518-a784e5dc4c8f'),
+  'Beaded Anklet': base('photo-1515562141207-7a88fb7ce338'),
+  'Pearl Anklet': base('photo-1573408301185-9146fe634ad0'),
+  'Heart Pendant': base('photo-160356159611-043a5f281823'),
+  'Cross Pendant': base('photo-1573408301185-9146fe634ad0'),
+  'Moonstone Pendant': base('photo-1506630448388-4e683c67e19e'),
+  'Initial Pendant': base('photo-1610377922950-17a2a2a0822a'),
+  'Butterfly Brooch': base('photo-1601121143461-93d49cdda891'),
+  'Floral Brooch': base('photo-1460353581641-37baddab0fa2'),
+  'Art Deco Brooch': base('photo-1515377905703-c4788e51af15'),
+  'Onyx Cufflinks': base('photo-1622434438188-iv7bd5477754'),
+  'Gold Knot Cufflinks': base('photo-1610377922950-17a2a2a0822a'),
+  'Enamel Flag Cufflinks': base('photo-1602751584552-8ba173803f93'),
+  'Pearl Hair Comb': base('photo-1522337360788-8b13dee7a37e'),
+  'Gold Hair Pin Set': base('photo-1515562141207-7a88fb7ce338'),
+  'Crystal Headband': base('photo-1511285560929-80b456fea0bc'),
+  'Nose Ring Stud': base('photo-1605100804763-247f67b3557e'),
+  'Belly Chain': base('photo-1599643478518-a784e5dc4c8f'),
+  'Toe Ring Set': base('photo-1506630448388-4e683c67e19e'),
+  'Bridal Jewellery Set': base('photo-1511285560929-80b456fea0bc'),
+  'Pearl Jewellery Set': base('photo-1515562141207-7a88fb7ce338'),
+  'Everyday Gold Set': base('photo-1610377922950-17a2a2a0822a'),
+};
+
+export function getItemImage(name, category) {
+  return itemImages[name] || categoryImages[category] || categoryImages.rings;
+}

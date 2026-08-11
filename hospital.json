@@ -1,0 +1,2950 @@
+{
+  "departments": [
+    "Cardiology",
+    "Neurology",
+    "Orthopedics",
+    "Pediatrics",
+    "General Medicine",
+    "Emergency",
+    "Dermatology",
+    "Oncology",
+    "Gynecology"
+  ],
+  "doctors": [
+    {
+      "id": 1,
+      "name": "Dr. Ananya Iyer",
+      "specialization": "Cardiologist",
+      "department": "Cardiology",
+      "phone": "98765-43210",
+      "email": "ananya.iyer@arogya.in",
+      "experience": 15,
+      "availability": "available",
+      "created_at": "2026-08-11T07:22:35.313Z"
+    },
+    {
+      "id": 2,
+      "name": "Dr. Rajesh Kumar",
+      "specialization": "Neurologist",
+      "department": "Neurology",
+      "phone": "98765-43211",
+      "email": "rajesh.kumar@arogya.in",
+      "experience": 12,
+      "availability": "available",
+      "created_at": "2026-08-11T07:22:35.313Z"
+    },
+    {
+      "id": 3,
+      "name": "Dr. Meera Patel",
+      "specialization": "Pediatrician",
+      "department": "Pediatrics",
+      "phone": "98765-43212",
+      "email": "meera.patel@arogya.in",
+      "experience": 8,
+      "availability": "available",
+      "created_at": "2026-08-11T07:22:35.313Z"
+    },
+    {
+      "id": 4,
+      "name": "Dr. Vikram Singh",
+      "specialization": "Orthopedic Surgeon",
+      "department": "Orthopedics",
+      "phone": "98765-43213",
+      "email": "vikram.singh@arogya.in",
+      "experience": 20,
+      "availability": "on-leave",
+      "created_at": "2026-08-11T07:22:35.313Z"
+    },
+    {
+      "id": 5,
+      "name": "Dr. Priya Sharma",
+      "specialization": "General Physician",
+      "department": "General Medicine",
+      "phone": "98765-43214",
+      "email": "priya.sharma@arogya.in",
+      "experience": 10,
+      "availability": "available",
+      "created_at": "2026-08-11T07:22:35.313Z"
+    },
+    {
+      "id": 6,
+      "name": "Dr. Arjun Reddy",
+      "specialization": "Emergency Specialist",
+      "department": "Emergency",
+      "phone": "98765-43215",
+      "email": "arjun.reddy@arogya.in",
+      "experience": 14,
+      "availability": "available",
+      "created_at": "2026-08-11T07:22:35.313Z"
+    },
+    {
+      "id": 7,
+      "name": "Dr. Kavita Nair",
+      "specialization": "Dermatologist",
+      "department": "Dermatology",
+      "phone": "98765-43216",
+      "email": "kavita.nair@arogya.in",
+      "experience": 9,
+      "availability": "available",
+      "created_at": "2026-08-11T07:22:35.313Z"
+    },
+    {
+      "id": 8,
+      "name": "Dr. Suresh Menon",
+      "specialization": "Oncologist",
+      "department": "Oncology",
+      "phone": "98765-43217",
+      "email": "suresh.menon@arogya.in",
+      "experience": 18,
+      "availability": "available",
+      "created_at": "2026-08-11T07:22:35.313Z"
+    },
+    {
+      "id": 9,
+      "name": "Dr. Lakshmi Reddy",
+      "specialization": "Gynecologist",
+      "department": "Gynecology",
+      "phone": "98765-43218",
+      "email": "lakshmi.reddy@arogya.in",
+      "experience": 13,
+      "availability": "available",
+      "created_at": "2026-08-11T07:36:53.356Z"
+    },
+    {
+      "id": 10,
+      "name": "Dr. Swathi Nambiar",
+      "specialization": "Obstetrician & Gynecologist",
+      "department": "Gynecology",
+      "phone": "98765-43219",
+      "email": "swathi.nambiar@arogya.in",
+      "experience": 11,
+      "availability": "available",
+      "created_at": "2026-08-11T07:36:53.356Z"
+    }
+  ],
+  "patients": [
+    {
+      "id": 1,
+      "name": "Ramesh Gupta",
+      "age": 45,
+      "gender": "Male",
+      "bloodGroup": "O+",
+      "phone": "91234-56780",
+      "email": "ramesh.gupta@gmail.com",
+      "address": "12 MG Road, Bengaluru",
+      "condition": "Hypertension",
+      "status": "admitted",
+      "admissionDate": "2026-08-08",
+      "created_at": "2026-08-11T07:22:35.313Z"
+    },
+    {
+      "id": 2,
+      "name": "Sneha Desai",
+      "age": 32,
+      "gender": "Female",
+      "bloodGroup": "A+",
+      "phone": "91234-56781",
+      "email": "sneha.desai@gmail.com",
+      "address": "45 Linking Road, Mumbai",
+      "condition": "Migraine",
+      "status": "outpatient",
+      "admissionDate": "2026-08-09",
+      "created_at": "2026-08-11T07:22:35.313Z"
+    },
+    {
+      "id": 3,
+      "name": "Harish Joshi",
+      "age": 67,
+      "gender": "Male",
+      "bloodGroup": "B-",
+      "phone": "91234-56782",
+      "email": "harish.joshi@gmail.com",
+      "address": "78 Connaught Place, Delhi",
+      "condition": "Fractured hip",
+      "status": "admitted",
+      "admissionDate": "2026-08-07",
+      "created_at": "2026-08-11T07:22:35.313Z"
+    },
+    {
+      "id": 4,
+      "name": "Pooja Verma",
+      "age": 28,
+      "gender": "Female",
+      "bloodGroup": "AB+",
+      "phone": "91234-56783",
+      "email": "pooja.verma@gmail.com",
+      "address": "23 Park Street, Kolkata",
+      "condition": "Pregnancy checkup",
+      "status": "outpatient",
+      "admissionDate": "2026-08-10",
+      "created_at": "2026-08-11T07:22:35.313Z"
+    },
+    {
+      "id": 5,
+      "name": "Mohammed Farooq",
+      "age": 55,
+      "gender": "Male",
+      "bloodGroup": "O-",
+      "phone": "91234-56784",
+      "email": "m.farooq@gmail.com",
+      "address": "56 Charminar Road, Hyderabad",
+      "condition": "Diabetes Type 2",
+      "status": "admitted",
+      "admissionDate": "2026-08-06",
+      "created_at": "2026-08-11T07:22:35.313Z"
+    },
+    {
+      "id": 6,
+      "name": "Aaradhya Pillai",
+      "age": 8,
+      "gender": "Female",
+      "bloodGroup": "A-",
+      "phone": "91234-56785",
+      "email": "aaradhya.p@gmail.com",
+      "address": "89 Marine Drive, Kochi",
+      "condition": "Asthma",
+      "status": "outpatient",
+      "admissionDate": "2026-08-10",
+      "created_at": "2026-08-11T07:22:35.313Z"
+    },
+    {
+      "id": 7,
+      "name": "Balaji Rao",
+      "age": 72,
+      "gender": "Male",
+      "bloodGroup": "B+",
+      "phone": "91234-56786",
+      "email": "balaji.rao@gmail.com",
+      "address": "34 Anna Salai, Chennai",
+      "condition": "Heart arrhythmia",
+      "status": "admitted",
+      "admissionDate": "2026-08-05",
+      "created_at": "2026-08-11T07:22:35.313Z"
+    },
+    {
+      "id": 8,
+      "name": "Divya Kulkarni",
+      "age": 41,
+      "gender": "Female",
+      "bloodGroup": "O+",
+      "phone": "91234-56787",
+      "email": "divya.kulkarni@gmail.com",
+      "address": "67 FC Road, Pune",
+      "condition": "Skin rash",
+      "status": "discharged",
+      "admissionDate": "2026-08-01",
+      "created_at": "2026-08-11T07:22:35.313Z"
+    }
+  ],
+  "appointments": [
+    {
+      "id": 9,
+      "patientId": 4,
+      "doctorId": 9,
+      "date": "2026-08-11",
+      "time": "09:00",
+      "type": "checkup",
+      "status": "scheduled",
+      "notes": "",
+      "created_at": "2026-08-11T07:38:05.951Z"
+    },
+    {
+      "id": 1,
+      "patientId": 1,
+      "doctorId": 1,
+      "date": "2026-08-11",
+      "time": "09:00",
+      "type": "follow-up",
+      "status": "scheduled",
+      "notes": "Blood pressure monitoring",
+      "created_at": "2026-08-11T07:22:35.313Z"
+    },
+    {
+      "id": 2,
+      "patientId": 2,
+      "doctorId": 2,
+      "date": "2026-08-11",
+      "time": "10:30",
+      "type": "checkup",
+      "status": "scheduled",
+      "notes": "MRI results review",
+      "created_at": "2026-08-11T07:22:35.313Z"
+    },
+    {
+      "id": 3,
+      "patientId": 3,
+      "doctorId": 4,
+      "date": "2026-08-11",
+      "time": "11:00",
+      "type": "follow-up",
+      "status": "scheduled",
+      "notes": "Post-surgery check",
+      "created_at": "2026-08-11T07:22:35.313Z"
+    },
+    {
+      "id": 4,
+      "patientId": 4,
+      "doctorId": 3,
+      "date": "2026-08-11",
+      "time": "14:00",
+      "type": "checkup",
+      "status": "scheduled",
+      "notes": "Routine prenatal visit",
+      "created_at": "2026-08-11T07:22:35.313Z"
+    },
+    {
+      "id": 5,
+      "patientId": 5,
+      "doctorId": 5,
+      "date": "2026-08-11",
+      "time": "15:30",
+      "type": "follow-up",
+      "status": "completed",
+      "notes": "Insulin dosage adjustment",
+      "created_at": "2026-08-11T07:22:35.313Z"
+    },
+    {
+      "id": 6,
+      "patientId": 6,
+      "doctorId": 3,
+      "date": "2026-08-12",
+      "time": "09:30",
+      "type": "checkup",
+      "status": "scheduled",
+      "notes": "Inhaler prescription renewal",
+      "created_at": "2026-08-11T07:22:35.313Z"
+    },
+    {
+      "id": 7,
+      "patientId": 7,
+      "doctorId": 1,
+      "date": "2026-08-12",
+      "time": "10:00",
+      "type": "emergency",
+      "status": "scheduled",
+      "notes": "Irregular heartbeat episode",
+      "created_at": "2026-08-11T07:22:35.313Z"
+    },
+    {
+      "id": 8,
+      "patientId": 8,
+      "doctorId": 7,
+      "date": "2026-08-10",
+      "time": "16:00",
+      "type": "checkup",
+      "status": "completed",
+      "notes": "Allergy patch test results",
+      "created_at": "2026-08-11T07:22:35.313Z"
+    }
+  ],
+  "nextDoctorId": 11,
+  "nextPatientId": 9,
+  "nextAppointmentId": 10,
+  "medicineCategories": [
+    "Pain Relief",
+    "Antibiotics",
+    "Diabetes",
+    "Cardiac",
+    "Respiratory",
+    "Vitamins",
+    "Skin Care",
+    "General",
+    "Ayurveda",
+    "Neurology",
+    "Orthopedics",
+    "Gynecology"
+  ],
+  "medicines": [
+    {
+      "id": 1,
+      "name": "Paracetamol 500mg",
+      "genericName": "Paracetamol",
+      "category": "Pain Relief",
+      "price": 10,
+      "stock": 699,
+      "unit": "10 tablets",
+      "prescriptionRequired": false,
+      "description": "Fever and pain relief",
+      "created_at": "2026-08-11T07:28:01.472Z",
+      "sizeOptions": [
+        {
+          "size": "10 tablets",
+          "price": 10,
+          "stock": 239
+        },
+        {
+          "size": "30 tablets",
+          "price": 15,
+          "stock": 200
+        },
+        {
+          "size": "50 tablets",
+          "price": 21,
+          "stock": 160
+        },
+        {
+          "size": "100 tablets",
+          "price": 33,
+          "stock": 100
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Ibuprofen 400mg",
+      "genericName": "Ibuprofen",
+      "category": "Pain Relief",
+      "price": 28,
+      "stock": 150,
+      "unit": "10 tablets",
+      "prescriptionRequired": false,
+      "description": "Anti-inflammatory pain relief",
+      "created_at": "2026-08-11T07:28:01.472Z",
+      "sizeOptions": [
+        {
+          "size": "10 tablets",
+          "price": 17,
+          "stock": 180
+        },
+        {
+          "size": "30 tablets",
+          "price": 28,
+          "stock": 150
+        },
+        {
+          "size": "50 tablets",
+          "price": 39,
+          "stock": 120
+        },
+        {
+          "size": "100 tablets",
+          "price": 62,
+          "stock": 75
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Azithromycin 500mg",
+      "genericName": "Azithromycin",
+      "category": "Antibiotics",
+      "price": 85,
+      "stock": 80,
+      "unit": "3 tablets",
+      "prescriptionRequired": true,
+      "description": "Bacterial infections",
+      "created_at": "2026-08-11T07:28:01.472Z",
+      "sizeOptions": [
+        {
+          "size": "10 tablets",
+          "price": 51,
+          "stock": 96
+        },
+        {
+          "size": "30 tablets",
+          "price": 85,
+          "stock": 80
+        },
+        {
+          "size": "50 tablets",
+          "price": 119,
+          "stock": 64
+        },
+        {
+          "size": "100 tablets",
+          "price": 187,
+          "stock": 40
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Amoxicillin 500mg",
+      "genericName": "Amoxicillin",
+      "category": "Antibiotics",
+      "price": 65,
+      "stock": 100,
+      "unit": "10 capsules",
+      "prescriptionRequired": true,
+      "description": "Broad spectrum antibiotic",
+      "created_at": "2026-08-11T07:28:01.472Z",
+      "sizeOptions": [
+        {
+          "size": "10 tablets",
+          "price": 39,
+          "stock": 120
+        },
+        {
+          "size": "30 tablets",
+          "price": 65,
+          "stock": 100
+        },
+        {
+          "size": "50 tablets",
+          "price": 91,
+          "stock": 80
+        },
+        {
+          "size": "100 tablets",
+          "price": 143,
+          "stock": 50
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Metformin 500mg",
+      "genericName": "Metformin",
+      "category": "Diabetes",
+      "price": 45,
+      "stock": 120,
+      "unit": "15 tablets",
+      "prescriptionRequired": true,
+      "description": "Type 2 diabetes management",
+      "created_at": "2026-08-11T07:28:01.472Z",
+      "sizeOptions": [
+        {
+          "size": "10 tablets",
+          "price": 27,
+          "stock": 144
+        },
+        {
+          "size": "30 tablets",
+          "price": 45,
+          "stock": 120
+        },
+        {
+          "size": "50 tablets",
+          "price": 63,
+          "stock": 96
+        },
+        {
+          "size": "100 tablets",
+          "price": 99,
+          "stock": 60
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "name": "Glimepiride 2mg",
+      "genericName": "Glimepiride",
+      "category": "Diabetes",
+      "price": 55,
+      "stock": 90,
+      "unit": "10 tablets",
+      "prescriptionRequired": true,
+      "description": "Blood sugar control",
+      "created_at": "2026-08-11T07:28:01.472Z",
+      "sizeOptions": [
+        {
+          "size": "10 tablets",
+          "price": 33,
+          "stock": 108
+        },
+        {
+          "size": "30 tablets",
+          "price": 55,
+          "stock": 90
+        },
+        {
+          "size": "50 tablets",
+          "price": 77,
+          "stock": 72
+        },
+        {
+          "size": "100 tablets",
+          "price": 121,
+          "stock": 45
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "name": "Amlodipine 5mg",
+      "genericName": "Amlodipine",
+      "category": "Cardiac",
+      "price": 35,
+      "stock": 110,
+      "unit": "10 tablets",
+      "prescriptionRequired": true,
+      "description": "Hypertension treatment",
+      "created_at": "2026-08-11T07:28:01.472Z",
+      "sizeOptions": [
+        {
+          "size": "10 tablets",
+          "price": 21,
+          "stock": 132
+        },
+        {
+          "size": "30 tablets",
+          "price": 35,
+          "stock": 110
+        },
+        {
+          "size": "50 tablets",
+          "price": 49,
+          "stock": 88
+        },
+        {
+          "size": "100 tablets",
+          "price": 77,
+          "stock": 55
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "name": "Atorvastatin 10mg",
+      "genericName": "Atorvastatin",
+      "category": "Cardiac",
+      "price": 75,
+      "stock": 95,
+      "unit": "10 tablets",
+      "prescriptionRequired": true,
+      "description": "Cholesterol management",
+      "created_at": "2026-08-11T07:28:01.472Z",
+      "sizeOptions": [
+        {
+          "size": "10 tablets",
+          "price": 45,
+          "stock": 114
+        },
+        {
+          "size": "30 tablets",
+          "price": 75,
+          "stock": 95
+        },
+        {
+          "size": "50 tablets",
+          "price": 105,
+          "stock": 76
+        },
+        {
+          "size": "100 tablets",
+          "price": 165,
+          "stock": 48
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "name": "Salbutamol Inhaler",
+      "genericName": "Salbutamol",
+      "category": "Respiratory",
+      "price": 180,
+      "stock": 60,
+      "unit": "1 inhaler",
+      "prescriptionRequired": true,
+      "description": "Asthma and breathing relief",
+      "created_at": "2026-08-11T07:28:01.472Z",
+      "sizeOptions": [
+        {
+          "size": "1 pack",
+          "price": 108,
+          "stock": 72
+        },
+        {
+          "size": "2 packs",
+          "price": 180,
+          "stock": 60
+        },
+        {
+          "size": "3 packs",
+          "price": 252,
+          "stock": 48
+        },
+        {
+          "size": "5 packs",
+          "price": 396,
+          "stock": 30
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "name": "Cetirizine 10mg",
+      "genericName": "Cetirizine",
+      "category": "General",
+      "price": 25,
+      "stock": 180,
+      "unit": "10 tablets",
+      "prescriptionRequired": false,
+      "description": "Allergy and hay fever",
+      "created_at": "2026-08-11T07:28:01.472Z",
+      "sizeOptions": [
+        {
+          "size": "10 tablets",
+          "price": 15,
+          "stock": 216
+        },
+        {
+          "size": "30 tablets",
+          "price": 25,
+          "stock": 180
+        },
+        {
+          "size": "50 tablets",
+          "price": 35,
+          "stock": 144
+        },
+        {
+          "size": "100 tablets",
+          "price": 55,
+          "stock": 90
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "name": "Omeprazole 20mg",
+      "genericName": "Omeprazole",
+      "category": "General",
+      "price": 55,
+      "stock": 140,
+      "unit": "10 capsules",
+      "prescriptionRequired": false,
+      "description": "Acidity and GERD relief",
+      "created_at": "2026-08-11T07:28:01.472Z",
+      "sizeOptions": [
+        {
+          "size": "10 tablets",
+          "price": 33,
+          "stock": 168
+        },
+        {
+          "size": "30 tablets",
+          "price": 55,
+          "stock": 140
+        },
+        {
+          "size": "50 tablets",
+          "price": 77,
+          "stock": 112
+        },
+        {
+          "size": "100 tablets",
+          "price": 121,
+          "stock": 70
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "name": "Vitamin D3 60k",
+      "genericName": "Cholecalciferol",
+      "category": "Vitamins",
+      "price": 120,
+      "stock": 75,
+      "unit": "4 capsules",
+      "prescriptionRequired": false,
+      "description": "Vitamin D supplement",
+      "created_at": "2026-08-11T07:28:01.472Z",
+      "sizeOptions": [
+        {
+          "size": "10 tablets",
+          "price": 72,
+          "stock": 90
+        },
+        {
+          "size": "30 tablets",
+          "price": 120,
+          "stock": 75
+        },
+        {
+          "size": "50 tablets",
+          "price": 168,
+          "stock": 60
+        },
+        {
+          "size": "100 tablets",
+          "price": 264,
+          "stock": 38
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "name": "Zincovit Tablet",
+      "genericName": "Multivitamin",
+      "category": "Vitamins",
+      "price": 95,
+      "stock": 100,
+      "unit": "15 tablets",
+      "prescriptionRequired": false,
+      "description": "Multivitamin with zinc",
+      "created_at": "2026-08-11T07:28:01.472Z",
+      "sizeOptions": [
+        {
+          "size": "10 tablets",
+          "price": 57,
+          "stock": 120
+        },
+        {
+          "size": "30 tablets",
+          "price": 95,
+          "stock": 100
+        },
+        {
+          "size": "50 tablets",
+          "price": 133,
+          "stock": 80
+        },
+        {
+          "size": "100 tablets",
+          "price": 209,
+          "stock": 50
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "name": "Clobetasol Cream",
+      "genericName": "Clobetasol",
+      "category": "Skin Care",
+      "price": 68,
+      "stock": 70,
+      "unit": "15g tube",
+      "prescriptionRequired": true,
+      "description": "Skin inflammation and rash",
+      "created_at": "2026-08-11T07:28:01.472Z",
+      "sizeOptions": [
+        {
+          "size": "15g",
+          "price": 41,
+          "stock": 84
+        },
+        {
+          "size": "30g",
+          "price": 68,
+          "stock": 70
+        },
+        {
+          "size": "50g",
+          "price": 95,
+          "stock": 56
+        },
+        {
+          "size": "100g",
+          "price": 150,
+          "stock": 35
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "name": "Insulin Glargine",
+      "genericName": "Insulin Glargine",
+      "category": "Diabetes",
+      "price": 650,
+      "stock": 40,
+      "unit": "1 pen",
+      "prescriptionRequired": true,
+      "description": "Long-acting insulin",
+      "created_at": "2026-08-11T07:28:01.472Z",
+      "sizeOptions": [
+        {
+          "size": "1 pack",
+          "price": 390,
+          "stock": 48
+        },
+        {
+          "size": "2 packs",
+          "price": 650,
+          "stock": 40
+        },
+        {
+          "size": "3 packs",
+          "price": 910,
+          "stock": 32
+        },
+        {
+          "size": "5 packs",
+          "price": 1430,
+          "stock": 20
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "name": "Chyawanprash",
+      "genericName": "Amla & Herbs",
+      "category": "Ayurveda",
+      "price": 320,
+      "stock": 85,
+      "unit": "500g jar",
+      "prescriptionRequired": false,
+      "description": "Immunity booster and daily rejuvenative tonic",
+      "created_at": "2026-08-11T07:32:29.881Z",
+      "sizeOptions": [
+        {
+          "size": "15g",
+          "price": 192,
+          "stock": 102
+        },
+        {
+          "size": "30g",
+          "price": 320,
+          "stock": 85
+        },
+        {
+          "size": "50g",
+          "price": 448,
+          "stock": 68
+        },
+        {
+          "size": "100g",
+          "price": 704,
+          "stock": 43
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "name": "Triphala Churna",
+      "genericName": "Triphala",
+      "category": "Ayurveda",
+      "price": 95,
+      "stock": 120,
+      "unit": "100g powder",
+      "prescriptionRequired": false,
+      "description": "Digestive cleanse and bowel regularity",
+      "created_at": "2026-08-11T07:32:29.881Z",
+      "sizeOptions": [
+        {
+          "size": "15g",
+          "price": 57,
+          "stock": 144
+        },
+        {
+          "size": "30g",
+          "price": 95,
+          "stock": 120
+        },
+        {
+          "size": "50g",
+          "price": 133,
+          "stock": 96
+        },
+        {
+          "size": "100g",
+          "price": 209,
+          "stock": 60
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "name": "Ashwagandha Tablets",
+      "genericName": "Withania somnifera",
+      "category": "Ayurveda",
+      "price": 180,
+      "stock": 100,
+      "unit": "60 tablets",
+      "prescriptionRequired": false,
+      "description": "Stress relief, strength and vitality",
+      "created_at": "2026-08-11T07:32:29.881Z",
+      "sizeOptions": [
+        {
+          "size": "10 tablets",
+          "price": 108,
+          "stock": 120
+        },
+        {
+          "size": "30 tablets",
+          "price": 180,
+          "stock": 100
+        },
+        {
+          "size": "50 tablets",
+          "price": 252,
+          "stock": 80
+        },
+        {
+          "size": "100 tablets",
+          "price": 396,
+          "stock": 50
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "name": "Brahmi Syrup",
+      "genericName": "Bacopa monnieri",
+      "category": "Ayurveda",
+      "price": 145,
+      "stock": 70,
+      "unit": "200ml bottle",
+      "prescriptionRequired": false,
+      "description": "Memory support and mental clarity",
+      "created_at": "2026-08-11T07:32:29.881Z",
+      "sizeOptions": [
+        {
+          "size": "100ml",
+          "price": 87,
+          "stock": 84
+        },
+        {
+          "size": "200ml",
+          "price": 145,
+          "stock": 70
+        },
+        {
+          "size": "500ml",
+          "price": 203,
+          "stock": 56
+        },
+        {
+          "size": "1L",
+          "price": 319,
+          "stock": 35
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "name": "Tulsi Drops",
+      "genericName": "Ocimum sanctum",
+      "category": "Ayurveda",
+      "price": 110,
+      "stock": 90,
+      "unit": "30ml drops",
+      "prescriptionRequired": false,
+      "description": "Respiratory wellness and immunity",
+      "created_at": "2026-08-11T07:32:29.881Z",
+      "sizeOptions": [
+        {
+          "size": "100ml",
+          "price": 66,
+          "stock": 108
+        },
+        {
+          "size": "200ml",
+          "price": 110,
+          "stock": 90
+        },
+        {
+          "size": "500ml",
+          "price": 154,
+          "stock": 72
+        },
+        {
+          "size": "1L",
+          "price": 242,
+          "stock": 45
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "name": "Dashmoolarishta",
+      "genericName": "Dashmool",
+      "category": "Ayurveda",
+      "price": 165,
+      "stock": 55,
+      "unit": "450ml bottle",
+      "prescriptionRequired": false,
+      "description": "Joint pain and post-illness recovery",
+      "created_at": "2026-08-11T07:32:29.881Z",
+      "sizeOptions": [
+        {
+          "size": "100ml",
+          "price": 99,
+          "stock": 66
+        },
+        {
+          "size": "200ml",
+          "price": 165,
+          "stock": 55
+        },
+        {
+          "size": "500ml",
+          "price": 231,
+          "stock": 44
+        },
+        {
+          "size": "1L",
+          "price": 363,
+          "stock": 28
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "name": "Sitopaladi Churna",
+      "genericName": "Sitopaladi",
+      "category": "Ayurveda",
+      "price": 75,
+      "stock": 110,
+      "unit": "50g powder",
+      "prescriptionRequired": false,
+      "description": "Cough, cold and throat comfort",
+      "created_at": "2026-08-11T07:32:29.881Z",
+      "sizeOptions": [
+        {
+          "size": "15g",
+          "price": 45,
+          "stock": 132
+        },
+        {
+          "size": "30g",
+          "price": 75,
+          "stock": 110
+        },
+        {
+          "size": "50g",
+          "price": 105,
+          "stock": 88
+        },
+        {
+          "size": "100g",
+          "price": 165,
+          "stock": 55
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "name": "Mahayograj Guggul",
+      "genericName": "Guggul",
+      "category": "Ayurveda",
+      "price": 195,
+      "stock": 65,
+      "unit": "40 tablets",
+      "prescriptionRequired": false,
+      "description": "Joint health and inflammation support",
+      "created_at": "2026-08-11T07:32:29.881Z",
+      "sizeOptions": [
+        {
+          "size": "10 tablets",
+          "price": 117,
+          "stock": 78
+        },
+        {
+          "size": "30 tablets",
+          "price": 195,
+          "stock": 65
+        },
+        {
+          "size": "50 tablets",
+          "price": 273,
+          "stock": 52
+        },
+        {
+          "size": "100 tablets",
+          "price": 429,
+          "stock": 33
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "name": "Neem Capsules",
+      "genericName": "Azadirachta indica",
+      "category": "Ayurveda",
+      "price": 130,
+      "stock": 80,
+      "unit": "60 capsules",
+      "prescriptionRequired": false,
+      "description": "Blood purification and skin health",
+      "created_at": "2026-08-11T07:32:29.881Z",
+      "sizeOptions": [
+        {
+          "size": "10 tablets",
+          "price": 78,
+          "stock": 96
+        },
+        {
+          "size": "30 tablets",
+          "price": 130,
+          "stock": 80
+        },
+        {
+          "size": "50 tablets",
+          "price": 182,
+          "stock": 64
+        },
+        {
+          "size": "100 tablets",
+          "price": 286,
+          "stock": 40
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "name": "Aloe Vera Juice",
+      "genericName": "Aloe barbadensis",
+      "category": "Ayurveda",
+      "price": 220,
+      "stock": 60,
+      "unit": "1 litre",
+      "prescriptionRequired": false,
+      "description": "Digestion, acidity and skin nourishment",
+      "created_at": "2026-08-11T07:32:29.881Z",
+      "sizeOptions": [
+        {
+          "size": "100ml",
+          "price": 132,
+          "stock": 72
+        },
+        {
+          "size": "200ml",
+          "price": 220,
+          "stock": 60
+        },
+        {
+          "size": "500ml",
+          "price": 308,
+          "stock": 48
+        },
+        {
+          "size": "1L",
+          "price": 484,
+          "stock": 30
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "name": "Amritarishta",
+      "genericName": "Amrita",
+      "category": "Ayurveda",
+      "price": 155,
+      "stock": 50,
+      "unit": "450ml bottle",
+      "prescriptionRequired": false,
+      "description": "Fever management and liver support",
+      "created_at": "2026-08-11T07:32:29.881Z",
+      "sizeOptions": [
+        {
+          "size": "100ml",
+          "price": 93,
+          "stock": 60
+        },
+        {
+          "size": "200ml",
+          "price": 155,
+          "stock": 50
+        },
+        {
+          "size": "500ml",
+          "price": 217,
+          "stock": 40
+        },
+        {
+          "size": "1L",
+          "price": 341,
+          "stock": 25
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "name": "Kumaryasava",
+      "genericName": "Kumari (Aloe)",
+      "category": "Ayurveda",
+      "price": 140,
+      "stock": 45,
+      "unit": "450ml bottle",
+      "prescriptionRequired": false,
+      "description": "Women's wellness and digestive tonic",
+      "created_at": "2026-08-11T07:32:29.881Z",
+      "sizeOptions": [
+        {
+          "size": "100ml",
+          "price": 84,
+          "stock": 54
+        },
+        {
+          "size": "200ml",
+          "price": 140,
+          "stock": 45
+        },
+        {
+          "size": "500ml",
+          "price": 196,
+          "stock": 36
+        },
+        {
+          "size": "1L",
+          "price": 308,
+          "stock": 23
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "name": "Liv.52 Tablets",
+      "genericName": "Hepatic blend",
+      "category": "Ayurveda",
+      "price": 125,
+      "stock": 95,
+      "unit": "100 tablets",
+      "prescriptionRequired": false,
+      "description": "Liver protection and appetite support",
+      "created_at": "2026-08-11T07:32:29.881Z",
+      "sizeOptions": [
+        {
+          "size": "10 tablets",
+          "price": 75,
+          "stock": 114
+        },
+        {
+          "size": "30 tablets",
+          "price": 125,
+          "stock": 95
+        },
+        {
+          "size": "50 tablets",
+          "price": 175,
+          "stock": 76
+        },
+        {
+          "size": "100 tablets",
+          "price": 275,
+          "stock": 48
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "name": "Septilin Tablets",
+      "genericName": "Immuno blend",
+      "category": "Ayurveda",
+      "price": 135,
+      "stock": 88,
+      "unit": "60 tablets",
+      "prescriptionRequired": false,
+      "description": "Natural immunity and infection resistance",
+      "created_at": "2026-08-11T07:32:29.881Z",
+      "sizeOptions": [
+        {
+          "size": "10 tablets",
+          "price": 81,
+          "stock": 106
+        },
+        {
+          "size": "30 tablets",
+          "price": 135,
+          "stock": 88
+        },
+        {
+          "size": "50 tablets",
+          "price": 189,
+          "stock": 70
+        },
+        {
+          "size": "100 tablets",
+          "price": 297,
+          "stock": 44
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "name": "Shatavari Granules",
+      "genericName": "Asparagus racemosus",
+      "category": "Ayurveda",
+      "price": 210,
+      "stock": 55,
+      "unit": "200g granules",
+      "prescriptionRequired": false,
+      "description": "Hormonal balance and general tonic for women",
+      "created_at": "2026-08-11T07:32:29.881Z",
+      "sizeOptions": [
+        {
+          "size": "15g",
+          "price": 126,
+          "stock": 66
+        },
+        {
+          "size": "30g",
+          "price": 210,
+          "stock": 55
+        },
+        {
+          "size": "50g",
+          "price": 294,
+          "stock": 44
+        },
+        {
+          "size": "100g",
+          "price": 462,
+          "stock": 28
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "name": "Giloy Ghan Vati",
+      "genericName": "Tinospora cordifolia",
+      "category": "Ayurveda",
+      "price": 90,
+      "stock": 100,
+      "unit": "40 tablets",
+      "prescriptionRequired": false,
+      "description": "Immunity, fever and detox support",
+      "created_at": "2026-08-11T07:32:29.881Z",
+      "sizeOptions": [
+        {
+          "size": "10 tablets",
+          "price": 54,
+          "stock": 120
+        },
+        {
+          "size": "30 tablets",
+          "price": 90,
+          "stock": 100
+        },
+        {
+          "size": "50 tablets",
+          "price": 126,
+          "stock": 80
+        },
+        {
+          "size": "100 tablets",
+          "price": 198,
+          "stock": 50
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "name": "Panch Tulsi Drops",
+      "genericName": "Five Tulsi blend",
+      "category": "Ayurveda",
+      "price": 120,
+      "stock": 75,
+      "unit": "30ml drops",
+      "prescriptionRequired": false,
+      "description": "Cough, congestion and natural antibiotic effect",
+      "created_at": "2026-08-11T07:32:29.881Z",
+      "sizeOptions": [
+        {
+          "size": "100ml",
+          "price": 72,
+          "stock": 90
+        },
+        {
+          "size": "200ml",
+          "price": 120,
+          "stock": 75
+        },
+        {
+          "size": "500ml",
+          "price": 168,
+          "stock": 60
+        },
+        {
+          "size": "1L",
+          "price": 264,
+          "stock": 38
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "name": "Maha Narayan Tel",
+      "genericName": "Medicated oil",
+      "category": "Ayurveda",
+      "price": 185,
+      "stock": 40,
+      "unit": "100ml oil",
+      "prescriptionRequired": false,
+      "description": "Massage oil for joint and muscle pain relief",
+      "created_at": "2026-08-11T07:32:29.881Z",
+      "sizeOptions": [
+        {
+          "size": "100ml",
+          "price": 111,
+          "stock": 48
+        },
+        {
+          "size": "200ml",
+          "price": 185,
+          "stock": 40
+        },
+        {
+          "size": "500ml",
+          "price": 259,
+          "stock": 32
+        },
+        {
+          "size": "1L",
+          "price": 407,
+          "stock": 20
+        }
+      ]
+    },
+    {
+      "id": 34,
+      "name": "Telmisartan 40mg",
+      "genericName": "Telmisartan",
+      "category": "Cardiac",
+      "price": 42,
+      "stock": 130,
+      "unit": "10 tablets",
+      "prescriptionRequired": true,
+      "description": "Hypertension and heart protection",
+      "created_at": "2026-08-11T07:40:31.342Z",
+      "sizeOptions": [
+        {
+          "size": "10 tablets",
+          "price": 25,
+          "stock": 156
+        },
+        {
+          "size": "30 tablets",
+          "price": 42,
+          "stock": 130
+        },
+        {
+          "size": "50 tablets",
+          "price": 59,
+          "stock": 104
+        },
+        {
+          "size": "100 tablets",
+          "price": 92,
+          "stock": 65
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "name": "Losartan 50mg",
+      "genericName": "Losartan",
+      "category": "Cardiac",
+      "price": 38,
+      "stock": 115,
+      "unit": "10 tablets",
+      "prescriptionRequired": true,
+      "description": "High blood pressure control",
+      "created_at": "2026-08-11T07:40:31.342Z",
+      "sizeOptions": [
+        {
+          "size": "10 tablets",
+          "price": 23,
+          "stock": 138
+        },
+        {
+          "size": "30 tablets",
+          "price": 38,
+          "stock": 115
+        },
+        {
+          "size": "50 tablets",
+          "price": 53,
+          "stock": 92
+        },
+        {
+          "size": "100 tablets",
+          "price": 84,
+          "stock": 58
+        }
+      ]
+    },
+    {
+      "id": 36,
+      "name": "Metoprolol 50mg",
+      "genericName": "Metoprolol",
+      "category": "Cardiac",
+      "price": 48,
+      "stock": 90,
+      "unit": "10 tablets",
+      "prescriptionRequired": true,
+      "description": "Heart arrhythmia and hypertension",
+      "created_at": "2026-08-11T07:40:31.342Z",
+      "sizeOptions": [
+        {
+          "size": "10 tablets",
+          "price": 29,
+          "stock": 108
+        },
+        {
+          "size": "30 tablets",
+          "price": 48,
+          "stock": 90
+        },
+        {
+          "size": "50 tablets",
+          "price": 67,
+          "stock": 72
+        },
+        {
+          "size": "100 tablets",
+          "price": 106,
+          "stock": 45
+        }
+      ]
+    },
+    {
+      "id": 37,
+      "name": "Clopidogrel 75mg",
+      "genericName": "Clopidogrel",
+      "category": "Cardiac",
+      "price": 95,
+      "stock": 85,
+      "unit": "10 tablets",
+      "prescriptionRequired": true,
+      "description": "Blood thinner for heart patients",
+      "created_at": "2026-08-11T07:40:31.342Z",
+      "sizeOptions": [
+        {
+          "size": "10 tablets",
+          "price": 57,
+          "stock": 102
+        },
+        {
+          "size": "30 tablets",
+          "price": 95,
+          "stock": 85
+        },
+        {
+          "size": "50 tablets",
+          "price": 133,
+          "stock": 68
+        },
+        {
+          "size": "100 tablets",
+          "price": 209,
+          "stock": 43
+        }
+      ]
+    },
+    {
+      "id": 38,
+      "name": "Digoxin 0.25mg",
+      "genericName": "Digoxin",
+      "category": "Cardiac",
+      "price": 55,
+      "stock": 60,
+      "unit": "10 tablets",
+      "prescriptionRequired": true,
+      "description": "Irregular heartbeat management",
+      "created_at": "2026-08-11T07:40:31.342Z",
+      "sizeOptions": [
+        {
+          "size": "10 tablets",
+          "price": 33,
+          "stock": 72
+        },
+        {
+          "size": "30 tablets",
+          "price": 55,
+          "stock": 60
+        },
+        {
+          "size": "50 tablets",
+          "price": 77,
+          "stock": 48
+        },
+        {
+          "size": "100 tablets",
+          "price": 121,
+          "stock": 30
+        }
+      ]
+    },
+    {
+      "id": 39,
+      "name": "Enalapril 5mg",
+      "genericName": "Enalapril",
+      "category": "Cardiac",
+      "price": 32,
+      "stock": 100,
+      "unit": "10 tablets",
+      "prescriptionRequired": true,
+      "description": "ACE inhibitor for hypertension",
+      "created_at": "2026-08-11T07:40:31.342Z",
+      "sizeOptions": [
+        {
+          "size": "10 tablets",
+          "price": 19,
+          "stock": 120
+        },
+        {
+          "size": "30 tablets",
+          "price": 32,
+          "stock": 100
+        },
+        {
+          "size": "50 tablets",
+          "price": 45,
+          "stock": 80
+        },
+        {
+          "size": "100 tablets",
+          "price": 70,
+          "stock": 50
+        }
+      ]
+    },
+    {
+      "id": 40,
+      "name": "Sumatriptan 50mg",
+      "genericName": "Sumatriptan",
+      "category": "Neurology",
+      "price": 145,
+      "stock": 70,
+      "unit": "3 tablets",
+      "prescriptionRequired": true,
+      "description": "Acute migraine attack relief",
+      "created_at": "2026-08-11T07:40:31.342Z",
+      "sizeOptions": [
+        {
+          "size": "10 tablets",
+          "price": 87,
+          "stock": 84
+        },
+        {
+          "size": "30 tablets",
+          "price": 145,
+          "stock": 70
+        },
+        {
+          "size": "50 tablets",
+          "price": 203,
+          "stock": 56
+        },
+        {
+          "size": "100 tablets",
+          "price": 319,
+          "stock": 35
+        }
+      ]
+    },
+    {
+      "id": 41,
+      "name": "Rizatriptan 10mg",
+      "genericName": "Rizatriptan",
+      "category": "Neurology",
+      "price": 165,
+      "stock": 55,
+      "unit": "3 tablets",
+      "prescriptionRequired": true,
+      "description": "Fast migraine headache relief",
+      "created_at": "2026-08-11T07:40:31.342Z",
+      "sizeOptions": [
+        {
+          "size": "10 tablets",
+          "price": 99,
+          "stock": 66
+        },
+        {
+          "size": "30 tablets",
+          "price": 165,
+          "stock": 55
+        },
+        {
+          "size": "50 tablets",
+          "price": 231,
+          "stock": 44
+        },
+        {
+          "size": "100 tablets",
+          "price": 363,
+          "stock": 28
+        }
+      ]
+    },
+    {
+      "id": 42,
+      "name": "Propranolol 40mg",
+      "genericName": "Propranolol",
+      "category": "Neurology",
+      "price": 35,
+      "stock": 95,
+      "unit": "10 tablets",
+      "prescriptionRequired": true,
+      "description": "Migraine prevention",
+      "created_at": "2026-08-11T07:40:31.342Z",
+      "sizeOptions": [
+        {
+          "size": "10 tablets",
+          "price": 21,
+          "stock": 114
+        },
+        {
+          "size": "30 tablets",
+          "price": 35,
+          "stock": 95
+        },
+        {
+          "size": "50 tablets",
+          "price": 49,
+          "stock": 76
+        },
+        {
+          "size": "100 tablets",
+          "price": 77,
+          "stock": 48
+        }
+      ]
+    },
+    {
+      "id": 43,
+      "name": "Flunarizine 10mg",
+      "genericName": "Flunarizine",
+      "category": "Neurology",
+      "price": 58,
+      "stock": 80,
+      "unit": "10 tablets",
+      "prescriptionRequired": true,
+      "description": "Chronic migraine prophylaxis",
+      "created_at": "2026-08-11T07:40:31.342Z",
+      "sizeOptions": [
+        {
+          "size": "10 tablets",
+          "price": 35,
+          "stock": 96
+        },
+        {
+          "size": "30 tablets",
+          "price": 58,
+          "stock": 80
+        },
+        {
+          "size": "50 tablets",
+          "price": 81,
+          "stock": 64
+        },
+        {
+          "size": "100 tablets",
+          "price": 128,
+          "stock": 40
+        }
+      ]
+    },
+    {
+      "id": 44,
+      "name": "Diclofenac Gel 1%",
+      "genericName": "Diclofenac",
+      "category": "Orthopedics",
+      "price": 85,
+      "stock": 75,
+      "unit": "30g tube",
+      "prescriptionRequired": false,
+      "description": "Joint and muscle pain relief gel",
+      "created_at": "2026-08-11T07:40:31.342Z",
+      "sizeOptions": [
+        {
+          "size": "15g",
+          "price": 51,
+          "stock": 90
+        },
+        {
+          "size": "30g",
+          "price": 85,
+          "stock": 75
+        },
+        {
+          "size": "50g",
+          "price": 119,
+          "stock": 60
+        },
+        {
+          "size": "100g",
+          "price": 187,
+          "stock": 38
+        }
+      ]
+    },
+    {
+      "id": 45,
+      "name": "Tramadol 50mg",
+      "genericName": "Tramadol",
+      "category": "Orthopedics",
+      "price": 72,
+      "stock": 65,
+      "unit": "10 capsules",
+      "prescriptionRequired": true,
+      "description": "Moderate to severe bone pain",
+      "created_at": "2026-08-11T07:40:31.342Z",
+      "sizeOptions": [
+        {
+          "size": "10 tablets",
+          "price": 43,
+          "stock": 78
+        },
+        {
+          "size": "30 tablets",
+          "price": 72,
+          "stock": 65
+        },
+        {
+          "size": "50 tablets",
+          "price": 101,
+          "stock": 52
+        },
+        {
+          "size": "100 tablets",
+          "price": 158,
+          "stock": 33
+        }
+      ]
+    },
+    {
+      "id": 46,
+      "name": "Calcium + Vitamin D3",
+      "genericName": "Calcium Carbonate",
+      "category": "Orthopedics",
+      "price": 145,
+      "stock": 110,
+      "unit": "30 tablets",
+      "prescriptionRequired": false,
+      "description": "Bone strength after fracture",
+      "created_at": "2026-08-11T07:40:31.342Z",
+      "sizeOptions": [
+        {
+          "size": "10 tablets",
+          "price": 87,
+          "stock": 132
+        },
+        {
+          "size": "30 tablets",
+          "price": 145,
+          "stock": 110
+        },
+        {
+          "size": "50 tablets",
+          "price": 203,
+          "stock": 88
+        },
+        {
+          "size": "100 tablets",
+          "price": 319,
+          "stock": 55
+        }
+      ]
+    },
+    {
+      "id": 47,
+      "name": "Collagen Peptide",
+      "genericName": "Collagen",
+      "category": "Orthopedics",
+      "price": 520,
+      "stock": 40,
+      "unit": "250g powder",
+      "prescriptionRequired": false,
+      "description": "Bone and joint recovery support",
+      "created_at": "2026-08-11T07:40:31.342Z",
+      "sizeOptions": [
+        {
+          "size": "15g",
+          "price": 312,
+          "stock": 48
+        },
+        {
+          "size": "30g",
+          "price": 520,
+          "stock": 40
+        },
+        {
+          "size": "50g",
+          "price": 728,
+          "stock": 32
+        },
+        {
+          "size": "100g",
+          "price": 1144,
+          "stock": 20
+        }
+      ]
+    },
+    {
+      "id": 48,
+      "name": "Aceclofenac 100mg",
+      "genericName": "Aceclofenac",
+      "category": "Orthopedics",
+      "price": 45,
+      "stock": 120,
+      "unit": "10 tablets",
+      "prescriptionRequired": false,
+      "description": "Post-surgery joint inflammation",
+      "created_at": "2026-08-11T07:40:31.342Z",
+      "sizeOptions": [
+        {
+          "size": "10 tablets",
+          "price": 27,
+          "stock": 144
+        },
+        {
+          "size": "30 tablets",
+          "price": 45,
+          "stock": 120
+        },
+        {
+          "size": "50 tablets",
+          "price": 63,
+          "stock": 96
+        },
+        {
+          "size": "100 tablets",
+          "price": 99,
+          "stock": 60
+        }
+      ]
+    },
+    {
+      "id": 49,
+      "name": "Folic Acid 5mg",
+      "genericName": "Folic Acid",
+      "category": "Gynecology",
+      "price": 35,
+      "stock": 150,
+      "unit": "30 tablets",
+      "prescriptionRequired": false,
+      "description": "Essential for pregnancy and fetal development",
+      "created_at": "2026-08-11T07:40:31.342Z",
+      "sizeOptions": [
+        {
+          "size": "10 tablets",
+          "price": 21,
+          "stock": 180
+        },
+        {
+          "size": "30 tablets",
+          "price": 35,
+          "stock": 150
+        },
+        {
+          "size": "50 tablets",
+          "price": 49,
+          "stock": 120
+        },
+        {
+          "size": "100 tablets",
+          "price": 77,
+          "stock": 75
+        }
+      ]
+    },
+    {
+      "id": 50,
+      "name": "Iron + Folic Acid (Ferrous)",
+      "genericName": "Ferrous Sulfate",
+      "category": "Gynecology",
+      "price": 55,
+      "stock": 130,
+      "unit": "30 tablets",
+      "prescriptionRequired": false,
+      "description": "Pregnancy anemia prevention",
+      "created_at": "2026-08-11T07:40:31.342Z",
+      "sizeOptions": [
+        {
+          "size": "10 tablets",
+          "price": 33,
+          "stock": 156
+        },
+        {
+          "size": "30 tablets",
+          "price": 55,
+          "stock": 130
+        },
+        {
+          "size": "50 tablets",
+          "price": 77,
+          "stock": 104
+        },
+        {
+          "size": "100 tablets",
+          "price": 121,
+          "stock": 65
+        }
+      ]
+    },
+    {
+      "id": 51,
+      "name": "Prenatal Multivitamin",
+      "genericName": "Prenatal blend",
+      "category": "Gynecology",
+      "price": 285,
+      "stock": 70,
+      "unit": "30 capsules",
+      "prescriptionRequired": false,
+      "description": "Complete nutrition during pregnancy",
+      "created_at": "2026-08-11T07:40:31.342Z",
+      "sizeOptions": [
+        {
+          "size": "10 tablets",
+          "price": 171,
+          "stock": 84
+        },
+        {
+          "size": "30 tablets",
+          "price": 285,
+          "stock": 70
+        },
+        {
+          "size": "50 tablets",
+          "price": 399,
+          "stock": 56
+        },
+        {
+          "size": "100 tablets",
+          "price": 627,
+          "stock": 35
+        }
+      ]
+    },
+    {
+      "id": 52,
+      "name": "Progesterone 200mg",
+      "genericName": "Progesterone",
+      "category": "Gynecology",
+      "price": 195,
+      "stock": 45,
+      "unit": "10 capsules",
+      "prescriptionRequired": true,
+      "description": "Hormonal support in pregnancy",
+      "created_at": "2026-08-11T07:40:31.342Z",
+      "sizeOptions": [
+        {
+          "size": "10 tablets",
+          "price": 117,
+          "stock": 54
+        },
+        {
+          "size": "30 tablets",
+          "price": 195,
+          "stock": 45
+        },
+        {
+          "size": "50 tablets",
+          "price": 273,
+          "stock": 36
+        },
+        {
+          "size": "100 tablets",
+          "price": 429,
+          "stock": 23
+        }
+      ]
+    },
+    {
+      "id": 53,
+      "name": "Calcium Sandoz (Pregnancy)",
+      "genericName": "Calcium + Vit D",
+      "category": "Gynecology",
+      "price": 165,
+      "stock": 85,
+      "unit": "20 tablets",
+      "prescriptionRequired": false,
+      "description": "Calcium for pregnant women",
+      "created_at": "2026-08-11T07:40:31.342Z",
+      "sizeOptions": [
+        {
+          "size": "10 tablets",
+          "price": 99,
+          "stock": 102
+        },
+        {
+          "size": "30 tablets",
+          "price": 165,
+          "stock": 85
+        },
+        {
+          "size": "50 tablets",
+          "price": 231,
+          "stock": 68
+        },
+        {
+          "size": "100 tablets",
+          "price": 363,
+          "stock": 43
+        }
+      ]
+    },
+    {
+      "id": 54,
+      "name": "Sitagliptin 100mg",
+      "genericName": "Sitagliptin",
+      "category": "Diabetes",
+      "price": 185,
+      "stock": 75,
+      "unit": "10 tablets",
+      "prescriptionRequired": true,
+      "description": "Type 2 diabetes — DPP-4 inhibitor",
+      "created_at": "2026-08-11T07:40:31.342Z",
+      "sizeOptions": [
+        {
+          "size": "10 tablets",
+          "price": 111,
+          "stock": 90
+        },
+        {
+          "size": "30 tablets",
+          "price": 185,
+          "stock": 75
+        },
+        {
+          "size": "50 tablets",
+          "price": 259,
+          "stock": 60
+        },
+        {
+          "size": "100 tablets",
+          "price": 407,
+          "stock": 38
+        }
+      ]
+    },
+    {
+      "id": 55,
+      "name": "Gliclazide 80mg",
+      "genericName": "Gliclazide",
+      "category": "Diabetes",
+      "price": 48,
+      "stock": 100,
+      "unit": "10 tablets",
+      "prescriptionRequired": true,
+      "description": "Stimulates insulin release",
+      "created_at": "2026-08-11T07:40:31.342Z",
+      "sizeOptions": [
+        {
+          "size": "10 tablets",
+          "price": 29,
+          "stock": 120
+        },
+        {
+          "size": "30 tablets",
+          "price": 48,
+          "stock": 100
+        },
+        {
+          "size": "50 tablets",
+          "price": 67,
+          "stock": 80
+        },
+        {
+          "size": "100 tablets",
+          "price": 106,
+          "stock": 50
+        }
+      ]
+    },
+    {
+      "id": 56,
+      "name": "Empagliflozin 10mg",
+      "genericName": "Empagliflozin",
+      "category": "Diabetes",
+      "price": 220,
+      "stock": 55,
+      "unit": "10 tablets",
+      "prescriptionRequired": true,
+      "description": "Blood sugar control with heart benefits",
+      "created_at": "2026-08-11T07:40:31.342Z",
+      "sizeOptions": [
+        {
+          "size": "10 tablets",
+          "price": 132,
+          "stock": 66
+        },
+        {
+          "size": "30 tablets",
+          "price": 220,
+          "stock": 55
+        },
+        {
+          "size": "50 tablets",
+          "price": 308,
+          "stock": 44
+        },
+        {
+          "size": "100 tablets",
+          "price": 484,
+          "stock": 28
+        }
+      ]
+    },
+    {
+      "id": 57,
+      "name": "Glucose Test Strips",
+      "genericName": "Glucometer strips",
+      "category": "Diabetes",
+      "price": 850,
+      "stock": 35,
+      "unit": "50 strips",
+      "prescriptionRequired": false,
+      "description": "Home blood sugar monitoring",
+      "created_at": "2026-08-11T07:40:31.342Z",
+      "sizeOptions": [
+        {
+          "size": "10 tablets",
+          "price": 510,
+          "stock": 42
+        },
+        {
+          "size": "30 tablets",
+          "price": 850,
+          "stock": 35
+        },
+        {
+          "size": "50 tablets",
+          "price": 1190,
+          "stock": 28
+        },
+        {
+          "size": "100 tablets",
+          "price": 1870,
+          "stock": 18
+        }
+      ]
+    },
+    {
+      "id": 58,
+      "name": "Budesonide Inhaler",
+      "genericName": "Budesonide",
+      "category": "Respiratory",
+      "price": 320,
+      "stock": 55,
+      "unit": "1 inhaler",
+      "prescriptionRequired": true,
+      "description": "Long-term asthma control",
+      "created_at": "2026-08-11T07:40:31.342Z",
+      "sizeOptions": [
+        {
+          "size": "1 pack",
+          "price": 192,
+          "stock": 66
+        },
+        {
+          "size": "2 packs",
+          "price": 320,
+          "stock": 55
+        },
+        {
+          "size": "3 packs",
+          "price": 448,
+          "stock": 44
+        },
+        {
+          "size": "5 packs",
+          "price": 704,
+          "stock": 28
+        }
+      ]
+    },
+    {
+      "id": 59,
+      "name": "Montelukast 10mg",
+      "genericName": "Montelukast",
+      "category": "Respiratory",
+      "price": 95,
+      "stock": 90,
+      "unit": "10 tablets",
+      "prescriptionRequired": true,
+      "description": "Asthma and allergy prevention",
+      "created_at": "2026-08-11T07:40:31.342Z",
+      "sizeOptions": [
+        {
+          "size": "10 tablets",
+          "price": 57,
+          "stock": 108
+        },
+        {
+          "size": "30 tablets",
+          "price": 95,
+          "stock": 90
+        },
+        {
+          "size": "50 tablets",
+          "price": 133,
+          "stock": 72
+        },
+        {
+          "size": "100 tablets",
+          "price": 209,
+          "stock": 45
+        }
+      ]
+    },
+    {
+      "id": 60,
+      "name": "Ambroxol Syrup",
+      "genericName": "Ambroxol",
+      "category": "Respiratory",
+      "price": 65,
+      "stock": 100,
+      "unit": "100ml bottle",
+      "prescriptionRequired": false,
+      "description": "Chest congestion and cough in children",
+      "created_at": "2026-08-11T07:40:31.342Z",
+      "sizeOptions": [
+        {
+          "size": "100ml",
+          "price": 39,
+          "stock": 120
+        },
+        {
+          "size": "200ml",
+          "price": 65,
+          "stock": 100
+        },
+        {
+          "size": "500ml",
+          "price": 91,
+          "stock": 80
+        },
+        {
+          "size": "1L",
+          "price": 143,
+          "stock": 50
+        }
+      ]
+    },
+    {
+      "id": 61,
+      "name": "Levocetirizine 5mg",
+      "genericName": "Levocetirizine",
+      "category": "Respiratory",
+      "price": 38,
+      "stock": 110,
+      "unit": "10 tablets",
+      "prescriptionRequired": false,
+      "description": "Allergic asthma and rhinitis",
+      "created_at": "2026-08-11T07:40:31.342Z",
+      "sizeOptions": [
+        {
+          "size": "10 tablets",
+          "price": 23,
+          "stock": 132
+        },
+        {
+          "size": "30 tablets",
+          "price": 38,
+          "stock": 110
+        },
+        {
+          "size": "50 tablets",
+          "price": 53,
+          "stock": 88
+        },
+        {
+          "size": "100 tablets",
+          "price": 84,
+          "stock": 55
+        }
+      ]
+    },
+    {
+      "id": 62,
+      "name": "Hydrocortisone Cream 1%",
+      "genericName": "Hydrocortisone",
+      "category": "Skin Care",
+      "price": 55,
+      "stock": 95,
+      "unit": "15g tube",
+      "prescriptionRequired": false,
+      "description": "Mild skin rash and itching",
+      "created_at": "2026-08-11T07:40:31.342Z",
+      "sizeOptions": [
+        {
+          "size": "15g",
+          "price": 33,
+          "stock": 114
+        },
+        {
+          "size": "30g",
+          "price": 55,
+          "stock": 95
+        },
+        {
+          "size": "50g",
+          "price": 77,
+          "stock": 76
+        },
+        {
+          "size": "100g",
+          "price": 121,
+          "stock": 48
+        }
+      ]
+    },
+    {
+      "id": 63,
+      "name": "Calamine Lotion",
+      "genericName": "Calamine",
+      "category": "Skin Care",
+      "price": 75,
+      "stock": 80,
+      "unit": "100ml bottle",
+      "prescriptionRequired": false,
+      "description": "Soothes skin rash and irritation",
+      "created_at": "2026-08-11T07:40:31.342Z",
+      "sizeOptions": [
+        {
+          "size": "100ml",
+          "price": 45,
+          "stock": 96
+        },
+        {
+          "size": "200ml",
+          "price": 75,
+          "stock": 80
+        },
+        {
+          "size": "500ml",
+          "price": 105,
+          "stock": 64
+        },
+        {
+          "size": "1L",
+          "price": 165,
+          "stock": 40
+        }
+      ]
+    },
+    {
+      "id": 64,
+      "name": "Betamethasone Cream",
+      "genericName": "Betamethasone",
+      "category": "Skin Care",
+      "price": 62,
+      "stock": 70,
+      "unit": "15g tube",
+      "prescriptionRequired": true,
+      "description": "Eczema and severe skin inflammation",
+      "created_at": "2026-08-11T07:40:31.342Z",
+      "sizeOptions": [
+        {
+          "size": "15g",
+          "price": 37,
+          "stock": 84
+        },
+        {
+          "size": "30g",
+          "price": 62,
+          "stock": 70
+        },
+        {
+          "size": "50g",
+          "price": 87,
+          "stock": 56
+        },
+        {
+          "size": "100g",
+          "price": 136,
+          "stock": 35
+        }
+      ]
+    },
+    {
+      "id": 65,
+      "name": "Mupirocin Ointment",
+      "genericName": "Mupirocin",
+      "category": "Skin Care",
+      "price": 115,
+      "stock": 60,
+      "unit": "5g tube",
+      "prescriptionRequired": true,
+      "description": "Bacterial skin infections",
+      "created_at": "2026-08-11T07:40:31.342Z",
+      "sizeOptions": [
+        {
+          "size": "15g",
+          "price": 69,
+          "stock": 72
+        },
+        {
+          "size": "30g",
+          "price": 115,
+          "stock": 60
+        },
+        {
+          "size": "50g",
+          "price": 161,
+          "stock": 48
+        },
+        {
+          "size": "100g",
+          "price": 253,
+          "stock": 30
+        }
+      ]
+    },
+    {
+      "id": 66,
+      "name": "Moisturizing Lotion (Cetaphil)",
+      "genericName": "Emollient",
+      "category": "Skin Care",
+      "price": 450,
+      "stock": 50,
+      "unit": "250ml",
+      "prescriptionRequired": false,
+      "description": "Dry and sensitive skin care",
+      "created_at": "2026-08-11T07:40:31.342Z",
+      "sizeOptions": [
+        {
+          "size": "100ml",
+          "price": 270,
+          "stock": 60
+        },
+        {
+          "size": "200ml",
+          "price": 450,
+          "stock": 50
+        },
+        {
+          "size": "500ml",
+          "price": 630,
+          "stock": 40
+        },
+        {
+          "size": "1L",
+          "price": 990,
+          "stock": 25
+        }
+      ]
+    },
+    {
+      "id": 67,
+      "name": "Dolo 650mg",
+      "genericName": "Paracetamol",
+      "category": "Pain Relief",
+      "price": 32,
+      "stock": 250,
+      "unit": "15 tablets",
+      "prescriptionRequired": false,
+      "description": "Fever and body pain",
+      "created_at": "2026-08-11T07:40:31.342Z",
+      "sizeOptions": [
+        {
+          "size": "10 tablets",
+          "price": 19,
+          "stock": 300
+        },
+        {
+          "size": "30 tablets",
+          "price": 32,
+          "stock": 250
+        },
+        {
+          "size": "50 tablets",
+          "price": 45,
+          "stock": 200
+        },
+        {
+          "size": "100 tablets",
+          "price": 70,
+          "stock": 125
+        }
+      ]
+    },
+    {
+      "id": 68,
+      "name": "Combiflam Tablet",
+      "genericName": "Ibuprofen + Paracetamol",
+      "category": "Pain Relief",
+      "price": 45,
+      "stock": 180,
+      "unit": "10 tablets",
+      "prescriptionRequired": false,
+      "description": "Combined pain and inflammation relief",
+      "created_at": "2026-08-11T07:40:31.342Z",
+      "sizeOptions": [
+        {
+          "size": "10 tablets",
+          "price": 27,
+          "stock": 216
+        },
+        {
+          "size": "30 tablets",
+          "price": 45,
+          "stock": 180
+        },
+        {
+          "size": "50 tablets",
+          "price": 63,
+          "stock": 144
+        },
+        {
+          "size": "100 tablets",
+          "price": 99,
+          "stock": 90
+        }
+      ]
+    },
+    {
+      "id": 69,
+      "name": "Ciprofloxacin 500mg",
+      "genericName": "Ciprofloxacin",
+      "category": "Antibiotics",
+      "price": 78,
+      "stock": 85,
+      "unit": "10 tablets",
+      "prescriptionRequired": true,
+      "description": "Urinary and gastrointestinal infections",
+      "created_at": "2026-08-11T07:40:31.342Z",
+      "sizeOptions": [
+        {
+          "size": "10 tablets",
+          "price": 47,
+          "stock": 102
+        },
+        {
+          "size": "30 tablets",
+          "price": 78,
+          "stock": 85
+        },
+        {
+          "size": "50 tablets",
+          "price": 109,
+          "stock": 68
+        },
+        {
+          "size": "100 tablets",
+          "price": 172,
+          "stock": 43
+        }
+      ]
+    },
+    {
+      "id": 70,
+      "name": "Cefixime 200mg",
+      "genericName": "Cefixime",
+      "category": "Antibiotics",
+      "price": 92,
+      "stock": 70,
+      "unit": "10 tablets",
+      "prescriptionRequired": true,
+      "description": "Respiratory and throat infections",
+      "created_at": "2026-08-11T07:40:31.342Z",
+      "sizeOptions": [
+        {
+          "size": "10 tablets",
+          "price": 55,
+          "stock": 84
+        },
+        {
+          "size": "30 tablets",
+          "price": 92,
+          "stock": 70
+        },
+        {
+          "size": "50 tablets",
+          "price": 129,
+          "stock": 56
+        },
+        {
+          "size": "100 tablets",
+          "price": 202,
+          "stock": 35
+        }
+      ]
+    },
+    {
+      "id": 71,
+      "name": "ORS Powder",
+      "genericName": "Oral Rehydration",
+      "category": "General",
+      "price": 22,
+      "stock": 200,
+      "unit": "1 sachet",
+      "prescriptionRequired": false,
+      "description": "Dehydration and diarrhea recovery",
+      "created_at": "2026-08-11T07:40:31.342Z",
+      "sizeOptions": [
+        {
+          "size": "10 tablets",
+          "price": 13,
+          "stock": 240
+        },
+        {
+          "size": "30 tablets",
+          "price": 22,
+          "stock": 200
+        },
+        {
+          "size": "50 tablets",
+          "price": 31,
+          "stock": 160
+        },
+        {
+          "size": "100 tablets",
+          "price": 48,
+          "stock": 100
+        }
+      ]
+    },
+    {
+      "id": 72,
+      "name": "Domperidone 10mg",
+      "genericName": "Domperidone",
+      "category": "General",
+      "price": 28,
+      "stock": 140,
+      "unit": "10 tablets",
+      "prescriptionRequired": false,
+      "description": "Nausea and vomiting relief",
+      "created_at": "2026-08-11T07:40:31.342Z",
+      "sizeOptions": [
+        {
+          "size": "10 tablets",
+          "price": 17,
+          "stock": 168
+        },
+        {
+          "size": "30 tablets",
+          "price": 28,
+          "stock": 140
+        },
+        {
+          "size": "50 tablets",
+          "price": 39,
+          "stock": 112
+        },
+        {
+          "size": "100 tablets",
+          "price": 62,
+          "stock": 70
+        }
+      ]
+    },
+    {
+      "id": 73,
+      "name": "B-Complex Forte",
+      "genericName": "B Vitamins",
+      "category": "Vitamins",
+      "price": 65,
+      "stock": 120,
+      "unit": "30 tablets",
+      "prescriptionRequired": false,
+      "description": "Energy and nerve health support",
+      "created_at": "2026-08-11T07:40:31.342Z",
+      "sizeOptions": [
+        {
+          "size": "10 tablets",
+          "price": 39,
+          "stock": 144
+        },
+        {
+          "size": "30 tablets",
+          "price": 65,
+          "stock": 120
+        },
+        {
+          "size": "50 tablets",
+          "price": 91,
+          "stock": 96
+        },
+        {
+          "size": "100 tablets",
+          "price": 143,
+          "stock": 60
+        }
+      ]
+    },
+    {
+      "id": 74,
+      "name": "Iron + B12 Tonic",
+      "genericName": "Ferrous + Cyanocobalamin",
+      "category": "Vitamins",
+      "price": 135,
+      "stock": 75,
+      "unit": "200ml syrup",
+      "prescriptionRequired": false,
+      "description": "Anemia and weakness recovery",
+      "created_at": "2026-08-11T07:40:31.342Z",
+      "sizeOptions": [
+        {
+          "size": "100ml",
+          "price": 81,
+          "stock": 90
+        },
+        {
+          "size": "200ml",
+          "price": 135,
+          "stock": 75
+        },
+        {
+          "size": "500ml",
+          "price": 189,
+          "stock": 60
+        },
+        {
+          "size": "1L",
+          "price": 297,
+          "stock": 38
+        }
+      ]
+    }
+  ],
+  "orders": [
+    {
+      "id": 4,
+      "patientId": 1,
+      "items": [
+        {
+          "medicineId": 1,
+          "size": "10 tablets",
+          "quantity": 1,
+          "price": 10
+        }
+      ],
+      "total": 10,
+      "status": "pending",
+      "orderDate": "2026-08-11",
+      "created_at": "2026-08-11T07:46:16.028Z"
+    },
+    {
+      "id": 1,
+      "patientId": 1,
+      "items": [
+        {
+          "medicineId": 7,
+          "quantity": 2,
+          "price": 35
+        },
+        {
+          "medicineId": 1,
+          "quantity": 1,
+          "price": 15
+        }
+      ],
+      "total": 85,
+      "status": "dispensed",
+      "orderDate": "2026-08-09",
+      "created_at": "2026-08-11T07:28:01.472Z"
+    },
+    {
+      "id": 2,
+      "patientId": 5,
+      "items": [
+        {
+          "medicineId": 5,
+          "quantity": 3,
+          "price": 45
+        },
+        {
+          "medicineId": 15,
+          "quantity": 1,
+          "price": 650
+        }
+      ],
+      "total": 785,
+      "status": "pending",
+      "orderDate": "2026-08-11",
+      "created_at": "2026-08-11T07:28:01.472Z"
+    },
+    {
+      "id": 3,
+      "patientId": 6,
+      "items": [
+        {
+          "medicineId": 9,
+          "quantity": 1,
+          "price": 180
+        }
+      ],
+      "total": 180,
+      "status": "dispensed",
+      "orderDate": "2026-08-10",
+      "created_at": "2026-08-11T07:28:01.472Z"
+    }
+  ],
+  "nextMedicineId": 75,
+  "nextOrderId": 5
+}
